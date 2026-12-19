@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الطقس</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🌤️ تطبيق الطقس</h1>
+            <p>اكتشف حالة الطقس في مدينتك</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="اكتب اسم المدينة (مثلاً: London أو Gaza أو Tokyo)"
+                >
+                <button id="searchBtn">بحث</button>
+            </div>
+
+            <div id="weatherResult"></div>
+
+            <section class="history">
+                <h3>عمليات البحث الأخيرة</h3>
+                <div id="historyList"></div>
+            </section>
+        </main>
+
+        <footer>
+            جامعة الأقصى — تصميم وإدارة مواقع الإنترنت 1
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
